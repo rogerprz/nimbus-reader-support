@@ -1,3 +1,9 @@
+---
+layout: migrated
+title: "Accessibility"
+redirect_to: https://readnimbus.com/support/accessibility/
+---
+
 # Accessibility
 
 Nimbus Reader is built with SwiftUI on Apple platforms, which gives us a lot of accessibility support out of the box, and we're actively improving on top of that.

@@ -1,3 +1,9 @@
+---
+layout: migrated
+title: "Nimbus Reader Support"
+redirect_to: https://readnimbus.com/support/
+---
+
 # Nimbus Reader Support
 
 Nimbus Reader is a speed-reading app for iPhone and iPad. This page is the support home for the app.

@@ -1,3 +1,9 @@
+---
+layout: migrated
+title: "Privacy Policy"
+redirect_to: https://readnimbus.com/support/privacy/
+---
+
 # Privacy Policy
 
 Effective date: 2026-10-24

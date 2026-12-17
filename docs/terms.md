@@ -1,3 +1,9 @@
+---
+layout: migrated
+title: "Terms & Conditions"
+redirect_to: https://readnimbus.com/support/terms/
+---
+
 # Terms & Conditions
 
 Effective date: 2026-09-30
