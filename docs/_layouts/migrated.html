@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | escape }} | Nimbus Reader</title>
+    <link rel="canonical" href="{{ page.redirect_to | escape }}">
+    <meta http-equiv="refresh" content="0; url={{ page.redirect_to | escape }}">
+  </head>
+  <body>
+    <h1>{{ page.title | escape }} has moved</h1>
+    <p>Find the current page at <a href="{{ page.redirect_to | escape }}">{{ page.redirect_to | escape }}</a>.</p>
+  </body>
+</html>
